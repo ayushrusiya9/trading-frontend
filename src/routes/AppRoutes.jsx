@@ -17,6 +17,7 @@ import Positions from "../pages/dashboard/Positions";
 import Profile from "../pages/dashboard/Profile";
 
 export default function AppRoutes() {
+  // in this file all routes are define
   return (
     <Routes>
       {/* Public */}
